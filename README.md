@@ -9,3 +9,19 @@
 
 </div>
 <p align="center"><img width="750" alt="image" src="https://github.com/citadelcutie/citadelcutie/blob/11da3f4e51c3d15906165587577d5fbc5b5a3dab/Untitled165_20261213223245.png" />
+
+
+  <table align="center"><caption>
+    <tr><td align="center">
+<details> 
+  <summary> 
+stamps
+  </a>
+</p>
+</summary>
+  <table align="center">
+
+align="center"><img width="750" alt="image" src="https://github.com/citadelcutie/citadelcutie/blob/8b9edc2845337f3a30717ada2672e645e9d55487/Tumblr_l_6204586232006.jpg"
+
+  </details>
+  </table>
