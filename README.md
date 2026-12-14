@@ -1,8 +1,7 @@
 <p align="center"><img width="750" alt="image" src="https://github.com/citadelcutie/citadelcutie/blob/11da3f4e51c3d15906165587577d5fbc5b5a3dab/Untitled150_20261213222728.png" />
 
 <p align="center">$\color{#FFD8DB}{\textsf{ 　　16-　Dni　/　Iwec　✙　Basic DNI　　 }}$
-<p FEFFED{ 　Safe　Server　1　✿　offtab　half　the　time 　}}$ 
-<p align="center">$\color{#4e3e40}{\textsf{ ❤︎ }}$
+<p align="center">$\color{#FEFFED}{\textsf{ ❤︎ }}$
 
   <div align="center">
 
